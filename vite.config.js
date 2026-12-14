@@ -10,5 +10,6 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 8080,
+    allowedHosts: ["outbid-probing-footpad.ngrok-free.dev"],
   },
 })
