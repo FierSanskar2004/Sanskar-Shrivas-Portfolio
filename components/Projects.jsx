@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import projects from '../src/data/projects.json';
 import ProjectSlide from './ProjectSlide';
+import '/home/dell/Desktop/MERN/Course/JS/React JS Scaler/practice-react/src/Substylers/projects.css';
 
 export default function Projects() {
   const [current, setCurrent] = useState(0);

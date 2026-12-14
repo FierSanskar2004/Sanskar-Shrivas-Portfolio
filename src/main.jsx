@@ -3,10 +3,10 @@ import ReactDOM from 'react-dom/client';
 import './app.css';
 import Navigation from '../components/Nav';
 import Foot from '../components/Foot';
-import Home from '../components/Home';
+// import Home from '../components/Home';
 // import Projects from '../components/Projects';
 // import { createRoot } from 'react-dom/client';
-import Friends from '../components/Peeps';
+import Msg from '../components/Try';
 
 
 ReactDOM.createRoot(document.getElementById('nav')).render(
@@ -17,7 +17,7 @@ ReactDOM.createRoot(document.getElementById('nav')).render(
 
 ReactDOM.createRoot(document.getElementById('main')).render(
   <StrictMode>
-   <Friends />
+   <Msg />
   </StrictMode>
 );
 
