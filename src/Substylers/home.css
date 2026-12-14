@@ -1,0 +1,43 @@
+.s1{
+    display: flex;
+    height: 619.2px;
+}
+
+.s1 .left{
+    width: 50vw;
+    text-align: center;
+    margin-top: 18%;
+    height: 619.2px;
+    color: Peachpuff;
+}
+
+.s1 .right{
+    width: 50vw;
+    right: 0px;
+}
+
+.s2{
+    margin: 0;
+    padding: 0;
+    background-color: peachpuff;
+}
+
+.s3{
+    background: azure;
+}
+
+.typed-text{
+    color: #fff;
+    font-weight: 700;
+}
+
+.typed-cursor{
+    color: #fff;
+    font-weight: 700;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink{
+    0%, 100%{ opacity: 1; }
+    50%{ opacity: 0; }
+}
