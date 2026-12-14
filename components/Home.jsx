@@ -9,7 +9,7 @@ export default function Home() {
     if (!typedRef.current) return;
 
     const typed = new Typed(typedRef.current, {
-      strings: ['Software Engineer","Frontend Developer","Fullstack'],
+      strings: ['Software Engineer', 'Frontend Developer', 'Fullstack'],
       typeSpeed: 40,
       backSpeed: 30,
       backDelay: 1500,
