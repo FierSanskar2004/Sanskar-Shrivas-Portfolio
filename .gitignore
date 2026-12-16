@@ -26,3 +26,13 @@ Thumbs.db
 
 # test output
 coverage/
+
+# Instruction folder (reference only, not part of the project)
+Instruction/
+
+# Vite HMR overlay
+.env.local
+
+# TypeScript
+*.ts
+*.tsbuildinfo

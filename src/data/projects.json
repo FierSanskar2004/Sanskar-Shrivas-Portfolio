@@ -1,26 +1,31 @@
 [
   {
-    "name": "Sanskar Shrivas - Portfolio Website",
-    "tech-stack": ["HTML","CSS","JS","ReactJS","JSON","Git","Github"],
-    "description": "Designed and built a responsive personal developer portfolio showcasing software projects, technical skills, and engineering workflows using modular front-end components, structured JSON data, and Git version control.",
-    "Github link": "",
-    "Live Link": "",
-    "srcimg": "/Media/icons.svg"
-  },
-  {
-    "name": "Cuidmo - Healthcare RAG Model",
-    "tech-stack": ["HTML","CSS","JS","ReactJS","SQL","LangChain","LangGraph","FastAPI","LLM","Git","Github"],
-    "description": "Architected an end-to-end Conversational AI and Retrieval-Augmented Generation (RAG) web application enabling users to upload, chunk, and query unstructured clinical documents through natural-language Q&A workflows powered by LangChain, LangGraph, FastAPI, SQL, and ReactJS.",
-    "Github link": "",
-    "Live Link": "",
-    "srcimg": "/Media/icons.svg"
-  },
-  {
     "name": "Banking ETL Pipeline",
-    "tech-stack": ["HTML","CSS","JS","ReactJS","SQL","LangChain","LangGraph","FastAPI"],
+    "tech-stack": ["HTML", "CSS", "JS", "ReactJS", "SQL", "LangChain", "LangGraph", "FastAPI"],
     "description": "Engineered a banking-focused RAG and data-processing ETL workflow across 200K+ records featuring automated data extraction, schema validation, QA/QC error handling, and database-backed FastAPI integration.",
     "Github link": "Confidential",
     "Live Link": "Confidential",
-    "srcimg": "/Media/icons.svg"
+    "badge": "Confidential • Internal Enterprise Pipeline",
+    "illustration": "etl",
+    "srcimg": ""
+  },
+  {
+    "name": "Cuidmo - Healthcare RAG Model",
+    "tech-stack": ["HTML", "CSS", "JS", "ReactJS", "SQL", "LangChain", "LangGraph", "FastAPI", "LLM", "Git", "GitHub"],
+    "description": "Architected an end-to-end Conversational AI and Retrieval-Augmented Generation (RAG) web application enabling users to upload, chunk, and query unstructured clinical documents through natural-language Q&A workflows powered by LangChain, LangGraph, FastAPI, SQL, and ReactJS.",
+    "Github link": "",
+    "Live Link": "",
+    "badge": "Research Project • Healthcare RAG",
+    "illustration": "healthcare",
+    "srcimg": "/Media/cuidmo.jpeg"
+  },
+  {
+    "name": "Sanskar Shrivas - Portfolio Website",
+    "tech-stack": ["HTML", "CSS", "JS", "ReactJS", "JSON", "Git", "GitHub"],
+    "description": "Designed and built a responsive personal developer portfolio showcasing software projects, technical skills, and engineering workflows using modular front-end components, structured JSON data, and Git version control.",
+    "Github link": "",
+    "Live Link": "",
+    "badge": "Portfolio • Open Source",
+    "srcimg": "/Media/portfolio.png"
   }
 ]

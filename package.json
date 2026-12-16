@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://FierSanskar2004.github.io",
   "scripts": {
     "site": "vite",
     "build": "vite build",

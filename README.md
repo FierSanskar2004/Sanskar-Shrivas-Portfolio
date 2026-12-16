@@ -1,16 +1,74 @@
-# React + Vite
+# Sanskar Shrivas - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A polished personal portfolio website built with **React 19**, **Vite 8**, and **React Router DOM**. 
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Visit the deployed site at: https://fiersanskar2004.github.io
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project was polished to match the design specifications from the Instruction folder, featuring:
 
-## Expanding the ESLint configuration
+- **Deep blue theme** (`#020817` → `#051336`) with pure white/emerald accents (`#10B981` / `#00E676`)
+- **React Router** client-side routing with a persistent glassmorphic top navigation bar
+- **Three fully styled pages**: Home, Projects, and Contact Me
+- **Responsive design** working from mobile (375px) to desktop (1440px)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Pages
+
+### Home (`/`)
+
+- Status pill: `• Open to Frontend & Fullstack Internship Roles`
+- Hero heading: `Hi, I'm Sanskar Shrivas`
+- Typed.js-animated subtitle cycling between `Software Engineer` and `Fullstack Developer`
+- Education tag: `B.Tech CSE Graduate, Batch of 2026 · GITAM Hyderabad`
+- Bio paragraph with CTA buttons: `Explore Projects →` and `Get in Touch`
+- Hexagonal HUD portrait with floating badges: `Based in Hyderabad` and `React · Python`
+- 2×2 skill card grid (Frontend, Backend, DBMS & Data, Tools & Environments)
+- Experience (`Celsior Technologies Ltd.`, Data Science Intern) and Education (`GITAM`) sections
+
+### Projects (`/projects`)
+
+- Horizontal carousel with featured `Banking ETL Pipeline` card and 5 additional slides
+- Carousel controls: circular arrow buttons (`<` `>`), pagination dots, and keyboard navigation (ArrowLeft/ArrowRight)
+- Each slide shows: project name, tech-stack pills, description, and a status badge or GitHub/Live links
+- Projects include:
+  1. **Banking ETL Pipeline** — Confidential • Internal Enterprise Pipeline
+  2. **Cuidmo — Healthcare RAG Model** — Research Project • Healthcare RAG (image: `cuidmo.jpeg`)
+  3. **Sanskar Shrivas — Portfolio Website** — Portfolio • Open Source
+
+### Contact Me (`/contact`)
+
+- Status pill: `• Let's connect on a call or message`
+- Heading: `Get in Touch`
+- Subtext: `Have an opening, a freelance project, or just want to chat full-stack?`
+- Four contact cards with actions:
+  - **Email** — Copy to clipboard with feedback
+  - **Phone** — `tel:+917416265261` click-to-call
+  - **LinkedIn** — Opens `https://www.linkedin.com/in/sanskar-shrivas/`
+  - **GitHub** — Opens `https://github.com/FierSanskar2004`
+- Right column: hexagonal HUD portrait with rotary telephone, audio waveforms, and badges (`On the Line • Hyderabad`, `Connected • 24/7 Digital Hub`)
+
+## Tech Stack
+
+- **Frontend**: React 19, Vite 8, React Router DOM, typed.js
+- **Styling**: Custom CSS (no Tailwind — pure CSS with CSS variables for the deep-blue theme)
+- **Animations**: typed.js for hero role titles, CSS keyframes for HUD orbits and waveforms
+- **Build**: `vite build` outputs to `dist/`
+
+## Scripts
+
+| Script | Description |
+|--------|-------------|
+| `npm run site` | Start Vite dev server (defaults to port 8080) |
+| `npm run build` | Generate production build in `dist/` |
+| `npm run lint` | Run ESLint |
+
+## Deployment
+
+This project is configured for GitHub Pages deployment. The `.github/workflows/deploy.yml` workflow builds the site and deploys to `gh-pages` branch. Ensure your `package.json` has the correct `homepage` field, or configure the workflow to match your repository name.
+
+## License
+
+MIT
