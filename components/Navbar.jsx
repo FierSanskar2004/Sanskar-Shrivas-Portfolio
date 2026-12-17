@@ -41,7 +41,7 @@ export default function Navbar() {
           </NavLink>
           <a
             className="resume-btn"
-            href={'https://drive.google.com/file/d/1oWht5mK0Us2cG34H_sbjcgGg5AkfepbL/view?usp=drive_link'}
+            href={'https://drive.google.com/file/d/1m51A3lWcAmhdWTBO2Vy15OLs17iPg13W/view?usp=drive_link'}
             target="_blank"
             rel="noopener noreferrer"
           >
