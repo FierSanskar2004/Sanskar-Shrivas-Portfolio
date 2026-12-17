@@ -4,7 +4,7 @@ A polished personal portfolio website built with **React 19**, **Vite 8**, and *
 
 ## Live Demo
 
-Visit the deployed site at: https://fiersanskar2004.github.io/Sanskar-Shrivas-Portfolio/
+Visit the deployed site at: [https://fiersanskar2004.github.io/Sanskar-Shrivas-Portfolio/](https://fiersanskar2004.github.io/Sanskar-Shrivas-Portfolio/src)
 
 ## Overview
 
