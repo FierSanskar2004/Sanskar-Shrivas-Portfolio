@@ -158,7 +158,7 @@ export default function Home() {
             <div className="hex-frame">
               <div className="hex-inner">
                 <img
-                  src="/Media/passport.jpg"
+                  src={`${import.meta.env.BASE_URL}Media/passport.jpg`}
                   alt="Sanskar Shrivas"
                   className="hero-portrait"
                 />

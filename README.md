@@ -57,6 +57,19 @@ This project was polished to match the design specifications from the Instructio
 - **Animations**: typed.js for hero role titles, CSS keyframes for HUD orbits and waveforms
 - **Build**: `vite build` outputs to `dist/`
 
+## Runtime versions
+
+This project uses Node.js **26.15.0** and npm **12.2.3**. The versions are pinned in `.nvmrc` and `package.json`, and npm enforces them during dependency installation.
+
+With nvm, run:
+
+```bash
+nvm install
+nvm use
+npm install --global npm@12.2.3
+npm ci
+```
+
 ## Scripts
 
 | Script | Description |

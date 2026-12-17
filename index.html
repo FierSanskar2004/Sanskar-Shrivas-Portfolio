@@ -5,6 +5,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="description" content="Sanskar Shrivas — Software Engineer & Fullstack Developer portfolio." />
         <title>Sanskar Shrivas - Portfolio</title>
+        <script>
+          const route = new URLSearchParams(window.location.search).get('route');
+          if (route) {
+            window.history.replaceState(null, '', '/Sanskar-Shrivas-Portfolio' + route);
+          }
+        </script>
     </head>
     <body>
         <div id="root"></div>

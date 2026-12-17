@@ -26,13 +26,16 @@ export default function ProjectCard({ project }) {
     imageSrc !== '' &&
     imageSrc.toLowerCase() !== 'null' &&
     imageSrc.toLowerCase() !== 'undefined';
+  const resolvedImageSrc = hasImage
+    ? `${import.meta.env.BASE_URL}${imageSrc.replace(/^\/+/, '')}`
+    : '';
 
   return (
     <article className="project-card">
       <div className="project-banner">
         {hasImage ? (
           <img
-            src={imageSrc}
+            src={resolvedImageSrc}
             alt={`${project.name} preview`}
             className="project-banner-img"
           />

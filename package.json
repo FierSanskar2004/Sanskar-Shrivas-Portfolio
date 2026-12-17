@@ -3,7 +3,12 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://FierSanskar2004.github.io",
+  "packageManager": "npm@12.2.3",
+  "engines": {
+    "node": "26.15.0",
+    "npm": "12.2.3"
+  },
+  "homepage": "https://FierSanskar2004.github.io/Sanskar-Shrivas-Portfolio/",
   "scripts": {
     "site": "vite",
     "build": "vite build",

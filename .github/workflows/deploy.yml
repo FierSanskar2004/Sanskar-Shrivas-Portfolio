@@ -3,9 +3,12 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [master]
+<<<<<<< HEAD
   pull_request:
     branches: [master]
     types: [opened, synchronize, reopened]
+=======
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)
 
 permissions:
   contents: read
@@ -20,6 +23,7 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
+<<<<<<< HEAD
       - name: 📦 Cache node_modules
         uses: actions/cache@v4
         with:
@@ -30,24 +34,57 @@ jobs:
 
       - name: 📥 Checkout repository
         uses: actions/checkout@v4
+=======
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v7
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)
         with:
           persist-credentials: false
           fetch-depth: 0
 
+<<<<<<< HEAD
+=======
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Set up npm
+        run: npm install --global npm@12.2.3
+
+      - name: Verify runtime versions
+        run: |
+          node --version
+          npm --version
+
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)
       - name: 🔧 Install dependencies
         run: npm ci
 
       - name: ✅ Run lint
+<<<<<<< HEAD
         run: npm run lint || true
+=======
+        run: npm run lint
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)
 
       - name: 🏗️ Build production
         run: npm run build
 
       - name: 📁 Upload GitHub Pages artifact
+<<<<<<< HEAD
         uses: actions/upload-pages-artifact@v3
+=======
+        uses: actions/upload-pages-artifact@v5
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)
         with:
           path: ./dist
 
       - name: 🚀 Deploy to GitHub Pages
         id: deployment
+<<<<<<< HEAD
         uses: actions/deploy-pages@v4
+=======
+        uses: actions/deploy-pages@v5
+>>>>>>> 751b958 (fix: prepare portfolio for GitHub Pages)

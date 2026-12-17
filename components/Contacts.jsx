@@ -128,7 +128,7 @@ export default function Contacts() {
             <div className="hex-frame hud-large">
               <div className="hex-inner">
                 <img
-                  src="/Media/contact.png"
+                  src={`${import.meta.env.BASE_URL}Media/contact.png`}
                   alt="Sanskar Shrivas holding a vintage rotary telephone"
                   className="contact-portrait"
                 />
